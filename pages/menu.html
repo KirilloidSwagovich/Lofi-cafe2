@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меню | Lofi-Cafe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Andika&family=Hachi+Maru+Pop&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Должны стоять ПЕРЕД .site для работы CSS-переключателей (~) -->
+  <input type="checkbox" id="theme">
+  <input type="checkbox" id="burger">
+
+  <div class="site">
+    <div class="page">
+
+      <header class="header">
+        <a class="logo" href="../index.html">Lofi-Cafe</a>
+
+        <a class="menu-link active" href="menu.html"><span>Меню</span></a>
+        <a class="menu-link" href="about.html"><span>О кафе</span></a>
+        <a class="menu-link" href="contacts.html"><span>Контакты</span></a>
+        <a class="menu-link" href="location.html"><span>Локация</span></a>
+
+        <label class="burger" for="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <label class="theme" for="theme">
+          <img class="icon-sun" src="../icons/sun.svg" alt="">
+          <img class="icon-moon" src="../icons/moon.svg" alt="">
+        </label>
+      </header>
+
+      <main class="menu">
+        <h1 class="section-title">Меню</h1>
+
+        <h2 class="category">Кофе</h2>
+
+        <div class="dishes">
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/espresso.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Эспрессо</h3>
+              <p class="dish-text">Крепкий и насыщенный, классика для начала дня.</p>
+              <span class="dish-price">900 ₸</span>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/cappuccino.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Капучино</h3>
+              <p class="dish-text">Эспрессо с нежной молочной пенкой.</p>
+              <span class="dish-price">1 400 ₸</span>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/latte.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Латте</h3>
+              <p class="dish-text">Мягкий вкус с большим количеством молока.</p>
+              <span class="dish-price">1 500 ₸</span>
+            </div>
+          </article>
+        </div>
+
+        <h2 class="category">Десерты</h2>
+
+        <div class="dishes">
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/cheesecake.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Чизкейк</h3>
+              <p class="dish-text">Нежный сливочный сыр на песочной основе.</p>
+              <span class="dish-price">1 800 ₸</span>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/croissant.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Круассан</h3>
+              <p class="dish-text">Хрустящий, с маслом и ванильным кремом.</p>
+              <span class="dish-price">1 200 ₸</span>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/tiramisu.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Тирамису</h3>
+              <p class="dish-text">Савоярди, маскарпоне и немного кофе.</p>
+              <span class="dish-price">2 000 ₸</span>
+            </div>
+          </article>
+        </div>
+
+        <h2 class="category">Горячее и закуски</h2>
+
+        <div class="dishes">
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/sandwich.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Сэндвич с курицей</h3>
+              <p class="dish-text">Тёплый хлеб, курица, овощи и соус.</p>
+              <span class="dish-price">2 400 ₸</span>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/pasta.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Паста карбонара</h3>
+              <p class="dish-text">Спагетти, бекон, пармезан и желток.</p>
+              <span class="dish-price">3 200 ₸</span>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish-img"><img src="../images/menu/salad.png" alt=""></div>
+            <div class="dish-body">
+              <h3 class="dish-name">Греческий салат</h3>
+              <p class="dish-text">Свежие овощи, фета и оливки.</p>
+              <span class="dish-price">2 600 ₸</span>
+            </div>
+          </article>
+        </div>
+      </main>
+
+      <section class="player">
+        <img class="player-bg" src="../images/player-bg.png" alt="">
+
+        <h2 class="player-title">Плеер</h2>
+
+        <div class="player-body">
+          <div class="player-left">
+            <div class="progress">
+              <div class="bar"></div>
+              <div class="knob"></div>
+            </div>
+
+            <div class="buttons">
+              <img class="back" src="../icons/back.svg" alt="Назад">
+              <img class="play" src="../icons/play.svg" alt="Играть">
+              <img class="forward" src="../icons/forward.svg" alt="Вперёд">
+            </div>
+          </div>
+
+          <div class="player-right">
+            <h3 class="music-title">Музыка</h3>
+            <ol class="tracks">
+              <li data-src="../music/track1.mp3">Трек 1</li>
+              <li data-src="../music/track2.mp3">Трек 2</li>
+              <li data-src="../music/track3.mp3">Трек 3</li>
+              <li data-src="../music/track4.mp3">Трек 4</li>
+            </ol>
+          </div>
+        </div>
+
+        <audio id="audio"></audio>
+      </section>
+
+      <footer class="footer" id="footer">
+        <div class="line"></div>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <img src="../icons/instagram.svg" alt="">
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="../icons/twitter.svg" alt="">
+          </a>
+          <a href="#" aria-label="Facebook">
+            <img src="../icons/facebook.svg" alt="">
+          </a>
+        </div>
+
+        <p class="footer-text">Powered by Kiruha</p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="../scripts/player.js"></script>
+</body>
+</html>

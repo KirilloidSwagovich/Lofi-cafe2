@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lofi-Cafe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Andika&family=Hachi+Maru+Pop&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Должны стоять ПЕРЕД .site для работы CSS-переключателей (~) -->
+  <input type="checkbox" id="theme">
+  <input type="checkbox" id="burger">
+
+  <div class="site">
+    <div class="page">
+
+      <header class="header">
+        <div class="logo">Lofi-Cafe</div>
+
+        <a class="menu-link" href="pages/menu.html"><span>Меню</span></a>
+        <a class="menu-link" href="pages/about.html"><span>О кафе</span></a>
+        <a class="menu-link" href="pages/contacts.html"><span>Контакты</span></a>
+        <a class="menu-link" href="pages/location.html"><span>Локация</span></a>
+
+        <label class="burger" for="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <label class="theme" for="theme">
+          <img class="icon-sun" src="icons/sun.svg" alt="">
+          <img class="icon-moon" src="icons/moon.svg" alt="">
+        </label>
+      </header>
+
+      <main class="cards">
+        <a class="card card-big" href="pages/reserve.html">
+          <img src="images/cafe-door.png" alt="">
+          <span class="card-text"><span>Забронировать столик</span></span>
+        </a>
+
+        <div class="right-column">
+          <a class="card card-wide" id="cafe" href="pages/gallery.html">
+            <img src="images/cafe-interior.png" alt="">
+            <span class="card-text"><span>Вид кафе</span></span>
+          </a>
+
+          <a class="card card-wide" id="order" href="pages/order.html">
+            <img src="images/cafe-order.png" alt="">
+            <span class="card-text"><span>Заказать онлайн</span></span>
+          </a>
+        </div>
+      </main>
+
+      <footer class="footer" id="footer">
+        <div class="line"></div>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <img src="icons/instagram.svg" alt="">
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="icons/twitter.svg" alt="">
+          </a>
+          <a href="#" aria-label="Facebook">
+            <img src="icons/facebook.svg" alt="">
+          </a>
+        </div>
+
+        <p class="footer-text">Powered by Kiruha</p>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

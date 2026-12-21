@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Локация | Lofi-Cafe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Andika&family=Hachi+Maru+Pop&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Должны стоять ПЕРЕД .site для работы CSS-переключателей (~) -->
+  <input type="checkbox" id="theme">
+  <input type="checkbox" id="burger">
+
+  <div class="site">
+    <div class="page">
+
+      <header class="header">
+        <a class="logo" href="../index.html">Lofi-Cafe</a>
+
+        <a class="menu-link" href="menu.html"><span>Меню</span></a>
+        <a class="menu-link" href="about.html"><span>О кафе</span></a>
+        <a class="menu-link" href="contacts.html"><span>Контакты</span></a>
+        <a class="menu-link active" href="location.html"><span>Локация</span></a>
+
+        <label class="burger" for="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <label class="theme" for="theme">
+          <img class="icon-sun" src="../icons/sun.svg" alt="">
+          <img class="icon-moon" src="../icons/moon.svg" alt="">
+        </label>
+      </header>
+
+      <main class="location">
+        <h1 class="section-title">Локация</h1>
+        <p class="location-address">г.Костанай, ул.Абая, 28</p>
+        <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1339.5738312421443!2d63.61004900137232!3d53.185494899907205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x43cc8b1fd51cfe79%3A0x23feff570f80031!2zQXhtZXQgQmFpdMWrcnN5bsWrbHkgYXR5bmRhxJ95IHVuaXZlcnNpdGV0xLE!5e0!3m2!1sru!2skz!4v1796631606735!5m2!1sru!2skz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      </main>
+
+      <footer class="footer" id="footer">
+        <div class="line"></div>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <img src="../icons/instagram.svg" alt="">
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="../icons/twitter.svg" alt="">
+          </a>
+          <a href="#" aria-label="Facebook">
+            <img src="../icons/facebook.svg" alt="">
+          </a>
+        </div>
+
+        <p class="footer-text">Powered by Kiruha</p>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

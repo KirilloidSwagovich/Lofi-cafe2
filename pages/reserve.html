@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Забронировать столик | Lofi-Cafe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Andika&family=Hachi+Maru+Pop&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Должны стоять ПЕРЕД .site для работы CSS-переключателей (~) -->
+  <input type="checkbox" id="theme">
+  <input type="checkbox" id="burger">
+
+  <div class="site">
+    <div class="page">
+
+      <header class="header">
+        <a class="logo" href="../index.html">Lofi-Cafe</a>
+
+        <a class="menu-link" href="menu.html"><span>Меню</span></a>
+        <a class="menu-link" href="about.html"><span>О кафе</span></a>
+        <a class="menu-link" href="contacts.html"><span>Контакты</span></a>
+        <a class="menu-link" href="location.html"><span>Локация</span></a>
+
+        <label class="burger" for="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <label class="theme" for="theme">
+          <img class="icon-sun" src="../icons/sun.svg" alt="">
+          <img class="icon-moon" src="../icons/moon.svg" alt="">
+        </label>
+      </header>
+
+      <main class="reserve">
+        <h1 class="section-title">Забронировать столик</h1>
+
+        <div class="plan">
+          <div class="cafe-bar">Бар</div>
+
+          <!-- пустые div — это проход между столами -->
+          <div class="tables">
+            <button class="table" type="button">1</button>
+            <button class="table" type="button">2</button>
+            <div></div>
+            <button class="table" type="button">3</button>
+            <button class="table" type="button">4</button>
+            <button class="table wide" type="button">5</button>
+            <div></div>
+            <button class="table wide" type="button">6</button>
+            <button class="table" type="button">7</button>
+            <button class="table" type="button">8</button>
+            <div></div>
+            <button class="table" type="button">9</button>
+            <button class="table" type="button">10</button>
+          </div>
+
+          <div class="door">Вход</div>
+
+          <p class="table-info">Выберите стол на схеме</p>
+
+          <form class="order-form booking-form" novalidate>
+            <label>Имя
+              <input type="text" id="name" placeholder="Как к вам обращаться">
+              <small class="error"></small>
+            </label>
+            <label>Телефон
+              <input type="tel" id="phone" placeholder="+7 777 123 45 67">
+              <small class="error"></small>
+            </label>
+            <label>Дата и время
+              <input type="datetime-local" id="when">
+              <small class="error"></small>
+            </label>
+
+            <button class="checkout" type="submit">Забронировать</button>
+            <p class="order-msg"></p>
+          </form>
+        </div>
+      </main>
+
+      <section class="player">
+        <img class="player-bg" src="../images/player-bg.png" alt="">
+
+        <h2 class="player-title">Плеер</h2>
+
+        <div class="player-body">
+          <div class="player-left">
+            <div class="progress">
+              <div class="bar"></div>
+              <div class="knob"></div>
+            </div>
+
+            <div class="buttons">
+              <img class="back" src="../icons/back.svg" alt="Назад">
+              <img class="play" src="../icons/play.svg" alt="Играть">
+              <img class="forward" src="../icons/forward.svg" alt="Вперёд">
+            </div>
+          </div>
+
+          <div class="player-right">
+            <h3 class="music-title">Музыка</h3>
+            <ol class="tracks">
+              <li data-src="../music/track1.mp3">Трек 1</li>
+              <li data-src="../music/track2.mp3">Трек 2</li>
+              <li data-src="../music/track3.mp3">Трек 3</li>
+              <li data-src="../music/track4.mp3">Трек 4</li>
+            </ol>
+          </div>
+        </div>
+
+        <audio id="audio"></audio>
+      </section>
+
+      <footer class="footer" id="footer">
+        <div class="line"></div>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <img src="../icons/instagram.svg" alt="">
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="../icons/twitter.svg" alt="">
+          </a>
+          <a href="#" aria-label="Facebook">
+            <img src="../icons/facebook.svg" alt="">
+          </a>
+        </div>
+
+        <p class="footer-text">Powered by Kiruha</p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="../scripts/reserve.js"></script>
+  <script src="../scripts/player.js"></script>
+</body>
+</html>
